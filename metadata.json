@@ -1,0 +1,6 @@
+{
+  "name": "M-T - 日本麻將戰績紀錄與數據分析",
+  "description": "專業日本麻將對局分數紀錄、月間與年間成績分析、聯賽管理與規則設定工具",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
